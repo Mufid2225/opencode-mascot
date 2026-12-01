@@ -1,0 +1,6 @@
+node_modules/
+.DS_Store
+
+# User-downloaded art assets; do not commit or redistribute.
+/assets/local/*
+!/assets/local/.gitkeep
